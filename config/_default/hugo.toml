@@ -1,6 +1,6 @@
 
 # 1. BaseURL MUST have the trailing slash
-baseURL = "https://griffschool-stack.github.io/emily-dye-portfolio/"
+baseURL = "https://emily-dye.github.io/portfolio/"
 languageCode = "en-us"
 title = "Emily Dye"
 theme = "blowfish"
